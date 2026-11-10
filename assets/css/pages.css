@@ -1,0 +1,226 @@
+/* ==========================================================================
+   Portafolio de Cristian Castelblanco | Paginas interiores (Sobre mi y Proyectos)
+   Se carga despues de landing.css y usa sus tokens y componentes.
+   ========================================================================== */
+
+/* Opcion actual del menu */
+.nav__trigger[aria-current="page"] {
+  color: var(--text);
+  box-shadow: inset 0 -2px 0 var(--accent);
+  border-radius: var(--r-ctrl) var(--r-ctrl) 0 0;
+}
+@media (max-width: 899px) {
+  .nav__trigger[aria-current="page"] { box-shadow: inset 3px 0 0 var(--accent); border-radius: var(--r-ctrl); }
+}
+
+/* ---------- Cabecera de pagina ---------- */
+.page-head { padding-block: clamp(2.75rem, 6vw, 5rem) clamp(2rem, 4vw, 3.25rem); }
+.eyebrow {
+  display: inline-block;
+  margin-bottom: 1.25rem;
+  padding: 0.4rem 0.8rem;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r-ctrl);
+  font-family: var(--mono);
+  font-size: 0.8rem;
+  letter-spacing: 0.02em;
+  color: var(--text-2);
+}
+.page-title {
+  font-size: clamp(2.1rem, 4.2vw, 3.4rem);
+  font-weight: 600;
+  line-height: 1.06;
+  letter-spacing: -0.04em;
+  text-wrap: balance;
+}
+.page-title span { color: var(--accent); }
+.page-lead { margin-top: 1.1rem; max-width: 56ch; font-size: clamp(1.05rem, 1.4vw, 1.2rem); color: var(--text-2); }
+
+.jump { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.75rem; }
+.jump a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 40px;
+  padding: 0 0.95rem;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r-ctrl);
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: border-color 0.2s, color 0.2s, background-color 0.2s;
+}
+.jump a:hover { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
+.jump .i { width: 1em; height: 1em; color: var(--accent); }
+
+/* ---------- Perfil ---------- */
+.profile {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: clamp(2rem, 5vw, 5rem);
+  align-items: center;
+}
+.profile__copy .page-title { max-width: 16ch; }
+.prose { display: grid; gap: 1rem; margin-top: 1.5rem; }
+.prose p { max-width: 58ch; color: var(--text-2); font-size: 1.05rem; }
+.profile__media { position: relative; justify-self: end; width: min(100%, 400px); margin: 0 14px 14px 0; }
+.profile__media::before {
+  content: "";
+  position: absolute;
+  inset: 14px -14px -14px 14px;
+  border: 1px solid var(--accent);
+  border-radius: var(--r-box);
+  opacity: 0.55;
+}
+.profile__media .ph { position: relative; aspect-ratio: 4 / 5; border-radius: var(--r-box); }
+
+/* ---------- Bloques con titulo a la izquierda ---------- */
+.split {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+  gap: clamp(1.5rem, 5vw, 5rem);
+  align-items: start;
+}
+.split .section__head { margin-bottom: 0; }
+.split__lead { margin-top: 0.9rem; color: var(--text-2); max-width: 36ch; }
+
+/* ---------- Tarjetas ---------- */
+.cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.card {
+  padding: clamp(1.4rem, 2.4vw, 2rem);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r-box);
+}
+.card__icon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  margin-bottom: 1rem;
+  background: var(--accent-soft);
+  color: var(--accent);
+  border-radius: var(--r-ctrl);
+}
+.card__icon .i { width: 1.3rem; height: 1.3rem; }
+.card h3 { font-size: 1.2rem; font-weight: 600; letter-spacing: -0.02em; }
+.card p { margin-top: 0.5rem; color: var(--text-2); font-size: 0.975rem; }
+.card--tint { background: linear-gradient(160deg, var(--accent-soft), transparent 62%), var(--surface); }
+
+/* ---------- Caso de estudio ---------- */
+.case__head { max-width: 64ch; }
+.case__title {
+  margin-top: 0.5rem;
+  font-size: clamp(1.9rem, 3.6vw, 2.75rem);
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+}
+.case__tagline { margin-top: 0.4rem; font-family: var(--mono); font-size: 0.85rem; color: var(--accent); }
+.case__summary { margin-top: 1rem; color: var(--text-2); font-size: 1.075rem; }
+.case__media { max-width: 880px; margin-top: 2rem; }
+.case__media .media { border-radius: var(--r-box); }
+
+.facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 1.25rem 2rem;
+  margin: 2rem 0 0;
+  padding-block: 1.4rem;
+  border-block: 1px solid var(--line);
+}
+.facts dt { font-family: var(--mono); font-size: 0.75rem; color: var(--text-2); }
+.facts dd { margin: 0.25rem 0 0; font-weight: 500; overflow-wrap: anywhere; }
+.facts a { color: var(--accent); }
+.facts a:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+.cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 2rem; }
+.cols .card p + p { margin-top: 0.75rem; }
+
+.panel {
+  margin-top: 1rem;
+  padding: clamp(1.25rem, 2.4vw, 1.75rem);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r-box);
+}
+.panel h3 { font-size: 1.1rem; font-weight: 600; letter-spacing: -0.02em; }
+.panel p { margin-top: 0.4rem; color: var(--text-2); font-size: 0.975rem; max-width: 70ch; }
+.panel .link-arrow { margin-top: 1rem; }
+
+.case__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.25rem; margin-top: 2rem; }
+
+/* Pasos numerados (como funcionara NEXO) */
+.steps { display: grid; gap: 0.6rem; margin: 0.75rem 0 0; padding: 0; list-style: none; counter-reset: paso; }
+.steps li {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.7rem;
+  align-items: start;
+  color: var(--text-2);
+  font-size: 0.95rem;
+  counter-increment: paso;
+}
+.steps li::before {
+  content: counter(paso);
+  display: grid;
+  place-items: center;
+  width: 1.55rem;
+  height: 1.55rem;
+  margin-top: 0.1rem;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+/* Lista de puntos (alcance) */
+.bullets { display: grid; gap: 0.5rem; margin-top: 0.75rem; }
+.bullets li { position: relative; padding-left: 1.1rem; color: var(--text-2); font-size: 0.95rem; }
+.bullets li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.62em;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+/* Etapas con su estado (NEXO) */
+.stages { margin-top: 0.75rem; border-top: 1px solid var(--line); }
+.stages li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.95rem;
+}
+.badge {
+  flex: none;
+  padding: 0.1rem 0.55rem;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r-ctrl);
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  color: var(--text-2);
+}
+.badge--ok { border-color: var(--accent); color: var(--accent); }
+.badge--now { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+
+/* ---------- Cierre de pagina ---------- */
+.closing { text-align: left; }
+.closing .section__lead { margin-top: 0.9rem; }
+.closing .hero__cta { margin-top: 1.75rem; }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 899px) {
+  .profile, .split { grid-template-columns: 1fr; }
+  .profile__media { justify-self: start; width: min(100%, 320px); margin: 0.75rem 14px 14px 0; }
+  .cards { grid-template-columns: 1fr; }
+  .cols { grid-template-columns: 1fr; }
+}

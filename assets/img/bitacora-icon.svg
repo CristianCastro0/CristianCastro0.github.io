@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 232 232" width="232" height="232" role="img" aria-label="Bitácora de Actividades">
+<defs><linearGradient id="brRingL" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#cc9c4a"></stop><stop offset="0.5" stop-color="#b07a30"></stop><stop offset="1" stop-color="#94651f"></stop></linearGradient></defs>
+<rect width="232" height="232" fill="#f4f0f0"/>
+<g transform="scale(0.9667)">
+<circle cx="120" cy="120" r="110" fill="none" stroke="url(#brRingL)" stroke-width="14"></circle>
+<g stroke="#a8742c" stroke-width="7.5" stroke-linecap="round">
+<path d="M120,30V54"></path>
+<path d="M120,186V210"></path>
+<path d="M30,120H54"></path>
+<path d="M186,120H210"></path>
+</g>
+<g transform="rotate(45 120 120)">
+<path d="M120,32L90,120H120Z" fill="#c9983f"></path>
+<path d="M120,32L150,120H120Z" fill="#9c6a24"></path>
+<path d="M120,208L90,120H120Z" fill="#3d2436"></path>
+<path d="M120,208L150,120H120Z" fill="#5c3a4f"></path>
+<circle cx="120" cy="120" r="9.5" fill="#f4f0f0"></circle>
+<circle cx="120" cy="120" r="3.6" fill="#a06d27"></circle>
+</g>
+</g>
+</svg>

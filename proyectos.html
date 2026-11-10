@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Proyectos | Cristian Castelblanco</title>
+  <meta name="description" content="Casos de estudio de Cristian Castelblanco: Bitácora de Actividades (full stack), NEXO (emprendimiento) y Anime Zombie Battle (videojuego en Unity).">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23f2a93b'/%3E%3Ctext x='32' y='42' font-family='monospace' font-size='28' font-weight='700' text-anchor='middle' fill='%230c1016'%3ECC%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/landing.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <script>
+    document.documentElement.classList.add('js');
+    try {
+      var t = localStorage.getItem('cc-theme');
+      if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+    } catch (e) {}
+  </script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+<symbol id="i-arrow-up-right" viewBox="0 0 256 256" fill="currentColor"><path d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"/></symbol>
+<symbol id="i-caret-down" viewBox="0 0 256 256" fill="currentColor"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></symbol>
+<symbol id="i-sun" viewBox="0 0 256 256" fill="currentColor"><path d="M120,40V16a8,8,0,0,1,16,0V40a8,8,0,0,1-16,0Zm72,88a64,64,0,1,1-64-64A64.07,64.07,0,0,1,192,128Zm-16,0a48,48,0,1,0-48,48A48.05,48.05,0,0,0,176,128ZM58.34,69.66A8,8,0,0,0,69.66,58.34l-16-16A8,8,0,0,0,42.34,53.66Zm0,116.68-16,16a8,8,0,0,0,11.32,11.32l16-16a8,8,0,0,0-11.32-11.32ZM192,72a8,8,0,0,0,5.66-2.34l16-16a8,8,0,0,0-11.32-11.32l-16,16A8,8,0,0,0,192,72Zm5.66,114.34a8,8,0,0,0-11.32,11.32l16,16a8,8,0,0,0,11.32-11.32ZM48,128a8,8,0,0,0-8-8H16a8,8,0,0,0,0,16H40A8,8,0,0,0,48,128Zm80,80a8,8,0,0,0-8,8v24a8,8,0,0,0,16,0V216A8,8,0,0,0,128,208Zm112-88H216a8,8,0,0,0,0,16h24a8,8,0,0,0,0-16Z"/></symbol>
+<symbol id="i-moon" viewBox="0 0 256 256" fill="currentColor"><path d="M233.54,142.23a8,8,0,0,0-8-2,88.08,88.08,0,0,1-109.8-109.8,8,8,0,0,0-10-10,104.84,104.84,0,0,0-52.91,37A104,104,0,0,0,136,224a103.09,103.09,0,0,0,62.52-20.88,104.84,104.84,0,0,0,37-52.91A8,8,0,0,0,233.54,142.23ZM188.9,190.34A88,88,0,0,1,65.66,67.11a89,89,0,0,1,31.4-26A106,106,0,0,0,96,56,104.11,104.11,0,0,0,200,160a106,106,0,0,0,14.92-1.06A89,89,0,0,1,188.9,190.34Z"/></symbol>
+<symbol id="i-envelope-simple" viewBox="0 0 256 256" fill="currentColor"><path d="M224,48H32a8,8,0,0,0-8,8V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A8,8,0,0,0,224,48ZM203.43,64,128,133.15,52.57,64ZM216,192H40V74.19l82.59,75.71a8,8,0,0,0,10.82,0L216,74.19V192Z"/></symbol>
+<symbol id="i-whatsapp-logo" viewBox="0 0 256 256" fill="currentColor"><path d="M187.58,144.84l-32-16a8,8,0,0,0-8,.5l-14.69,9.8a40.55,40.55,0,0,1-16-16l9.8-14.69a8,8,0,0,0,.5-8l-16-32A8,8,0,0,0,104,64a40,40,0,0,0-40,40,88.1,88.1,0,0,0,88,88,40,40,0,0,0,40-40A8,8,0,0,0,187.58,144.84ZM152,176a72.08,72.08,0,0,1-72-72A24,24,0,0,1,99.29,80.46l11.48,23L101,118a8,8,0,0,0-.73,7.51,56.47,56.47,0,0,0,30.15,30.15A8,8,0,0,0,138,155l14.61-9.74,23,11.48A24,24,0,0,1,152,176ZM128,24A104,104,0,0,0,36.18,176.88L24.83,210.93a16,16,0,0,0,20.24,20.24l34.05-11.35A104,104,0,1,0,128,24Zm0,192a87.87,87.87,0,0,1-44.06-11.81,8,8,0,0,0-6.54-.67L40,216,52.47,178.6a8,8,0,0,0-.66-6.54A88,88,0,1,1,128,216Z"/></symbol>
+<symbol id="i-github-logo" viewBox="0 0 256 256" fill="currentColor"><path d="M208.31,75.68A59.78,59.78,0,0,0,202.93,28,8,8,0,0,0,196,24a59.75,59.75,0,0,0-48,24H124A59.75,59.75,0,0,0,76,24a8,8,0,0,0-6.93,4,59.78,59.78,0,0,0-5.38,47.68A58.14,58.14,0,0,0,56,104v8a56.06,56.06,0,0,0,48.44,55.47A39.8,39.8,0,0,0,96,192v8H72a24,24,0,0,1-24-24A40,40,0,0,0,8,136a8,8,0,0,0,0,16,24,24,0,0,1,24,24,40,40,0,0,0,40,40H96v16a8,8,0,0,0,16,0V192a24,24,0,0,1,48,0v40a8,8,0,0,0,16,0V192a39.8,39.8,0,0,0-8.44-24.53A56.06,56.06,0,0,0,216,112v-8A58.14,58.14,0,0,0,208.31,75.68ZM200,112a40,40,0,0,1-40,40H112a40,40,0,0,1-40-40v-8a41.74,41.74,0,0,1,6.9-22.48A8,8,0,0,0,80,73.83a43.81,43.81,0,0,1,.79-33.58,43.88,43.88,0,0,1,32.32,20.06A8,8,0,0,0,119.82,64h32.35a8,8,0,0,0,6.74-3.69,43.87,43.87,0,0,1,32.32-20.06A43.81,43.81,0,0,1,192,73.83a8.09,8.09,0,0,0,1,7.65A41.72,41.72,0,0,1,200,104Z"/></symbol>
+<symbol id="i-linkedin-logo" viewBox="0 0 256 256" fill="currentColor"><path d="M216,24H40A16,16,0,0,0,24,40V216a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V40A16,16,0,0,0,216,24Zm0,192H40V40H216V216ZM96,112v64a8,8,0,0,1-16,0V112a8,8,0,0,1,16,0Zm88,28v36a8,8,0,0,1-16,0V140a20,20,0,0,0-40,0v36a8,8,0,0,1-16,0V112a8,8,0,0,1,15.79-1.78A36,36,0,0,1,184,140ZM100,84A12,12,0,1,1,88,72,12,12,0,0,1,100,84Z"/></symbol>
+<symbol id="i-copy" viewBox="0 0 256 256" fill="currentColor"><path d="M216,32H88a8,8,0,0,0-8,8V80H40a8,8,0,0,0-8,8V216a8,8,0,0,0,8,8H168a8,8,0,0,0,8-8V176h40a8,8,0,0,0,8-8V40A8,8,0,0,0,216,32ZM160,208H48V96H160Zm48-48H176V88a8,8,0,0,0-8-8H96V48H208Z"/></symbol>
+<symbol id="i-list" viewBox="0 0 256 256" fill="currentColor"><path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z"/></symbol>
+<symbol id="i-x" viewBox="0 0 256 256" fill="currentColor"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/></symbol>
+<symbol id="i-certificate" viewBox="0 0 256 256" fill="currentColor"><path d="M128,136a8,8,0,0,1-8,8H72a8,8,0,0,1,0-16h48A8,8,0,0,1,128,136Zm-8-40H72a8,8,0,0,0,0,16h48a8,8,0,0,0,0-16Zm112,65.47V224A8,8,0,0,1,220,231l-24-13.74L172,231A8,8,0,0,1,160,224V200H40a16,16,0,0,1-16-16V56A16,16,0,0,1,40,40H216a16,16,0,0,1,16,16V86.53a51.88,51.88,0,0,1,0,74.94ZM160,184V161.47A52,52,0,0,1,216,76V56H40V184Zm56-12a51.88,51.88,0,0,1-40,0v38.22l16-9.16a8,8,0,0,1,7.94,0l16,9.16Zm16-48a36,36,0,1,0-36,36A36,36,0,0,0,232,124Z"/></symbol>
+<symbol id="i-map-pin" viewBox="0 0 256 256" fill="currentColor"><path d="M128,64a40,40,0,1,0,40,40A40,40,0,0,0,128,64Zm0,64a24,24,0,1,1,24-24A24,24,0,0,1,128,128Zm0-112a88.1,88.1,0,0,0-88,88c0,31.4,14.51,64.68,42,96.25a254.19,254.19,0,0,0,41.45,38.3,8,8,0,0,0,9.18,0A254.19,254.19,0,0,0,174,200.25c27.45-31.57,42-64.85,42-96.25A88.1,88.1,0,0,0,128,16Zm0,206c-16.53-13-72-60.75-72-118a72,72,0,0,1,144,0C200,161.23,144.53,209,128,222Z"/></symbol>
+<symbol id="i-briefcase" viewBox="0 0 256 256" fill="currentColor"><path d="M216,56H176V48a24,24,0,0,0-24-24H104A24,24,0,0,0,80,48v8H40A16,16,0,0,0,24,72V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V72A16,16,0,0,0,216,56ZM96,48a8,8,0,0,1,8-8h48a8,8,0,0,1,8,8v8H96ZM216,72v41.61A184,184,0,0,1,128,136a184.07,184.07,0,0,1-88-22.38V72Zm0,128H40V131.64A200.19,200.19,0,0,0,128,152a200.25,200.25,0,0,0,88-20.37V200ZM104,112a8,8,0,0,1,8-8h32a8,8,0,0,1,0,16H112A8,8,0,0,1,104,112Z"/></symbol>
+<symbol id="i-graduation-cap" viewBox="0 0 256 256" fill="currentColor"><path d="M251.76,88.94l-120-64a8,8,0,0,0-7.52,0l-120,64a8,8,0,0,0,0,14.12L32,117.87v48.42a15.91,15.91,0,0,0,4.06,10.65C49.16,191.53,78.51,216,128,216a130,130,0,0,0,48-8.76V240a8,8,0,0,0,16,0V199.51a115.63,115.63,0,0,0,27.94-22.57A15.91,15.91,0,0,0,224,166.29V117.87l27.76-14.81a8,8,0,0,0,0-14.12ZM128,200c-43.27,0-68.72-21.14-80-33.71V126.4l76.24,40.66a8,8,0,0,0,7.52,0L176,143.47v46.34C163.4,195.69,147.52,200,128,200Zm80-33.75a97.83,97.83,0,0,1-16,14.25V134.93l16-8.53ZM188,118.94l-.22-.13-56-29.87a8,8,0,0,0-7.52,14.12L171,128l-43,22.93L25,96,128,41.07,231,96Z"/></symbol>
+<symbol id="i-check" viewBox="0 0 256 256" fill="currentColor"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></symbol>
+<symbol id="i-database" viewBox="0 0 256 256" fill="currentColor"><path d="M128,24C74.17,24,32,48.6,32,80v96c0,31.4,42.17,56,96,56s96-24.6,96-56V80C224,48.6,181.83,24,128,24Zm80,104c0,9.62-7.88,19.43-21.61,26.92C170.93,163.35,150.19,168,128,168s-42.93-4.65-58.39-13.08C55.88,147.43,48,137.62,48,128V111.36c17.06,15,46.23,24.64,80,24.64s62.94-9.68,80-24.64ZM69.61,53.08C85.07,44.65,105.81,40,128,40s42.93,4.65,58.39,13.08C200.12,60.57,208,70.38,208,80s-7.88,19.43-21.61,26.92C170.93,115.35,150.19,120,128,120s-42.93-4.65-58.39-13.08C55.88,99.43,48,89.62,48,80S55.88,60.57,69.61,53.08ZM186.39,202.92C170.93,211.35,150.19,216,128,216s-42.93-4.65-58.39-13.08C55.88,195.43,48,185.62,48,176V159.36c17.06,15,46.23,24.64,80,24.64s62.94-9.68,80-24.64V176C208,185.62,200.12,195.43,186.39,202.92Z"/></symbol>
+<symbol id="i-arrow-right" viewBox="0 0 256 256" fill="currentColor"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></symbol>
+<symbol id="i-file-pdf" viewBox="0 0 256 256" fill="currentColor"><path d="M224,152a8,8,0,0,1-8,8H192v16h16a8,8,0,0,1,0,16H192v16a8,8,0,0,1-16,0V152a8,8,0,0,1,8-8h32A8,8,0,0,1,224,152ZM92,172a28,28,0,0,1-28,28H56v8a8,8,0,0,1-16,0V152a8,8,0,0,1,8-8H64A28,28,0,0,1,92,172Zm-16,0a12,12,0,0,0-12-12H56v24h8A12,12,0,0,0,76,172Zm88,8a36,36,0,0,1-36,36H112a8,8,0,0,1-8-8V152a8,8,0,0,1,8-8h16A36,36,0,0,1,164,180Zm-16,0a20,20,0,0,0-20-20h-8v40h8A20,20,0,0,0,148,180ZM40,112V40A16,16,0,0,1,56,24h96a8,8,0,0,1,5.66,2.34l56,56A8,8,0,0,1,216,88v24a8,8,0,0,1-16,0V96H152a8,8,0,0,1-8-8V40H56v72a8,8,0,0,1-16,0ZM160,80h28.69L160,51.31Z"/></symbol>
+<symbol id="i-lock-simple" viewBox="0 0 256 256" fill="currentColor"><path d="M208,80H176V56a48,48,0,0,0-96,0V80H48A16,16,0,0,0,32,96V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V96A16,16,0,0,0,208,80ZM96,56a32,32,0,0,1,64,0V80H96ZM208,208H48V96H208V208Z"/></symbol>
+<symbol id="i-game-controller" viewBox="0 0 256 256" fill="currentColor"><path d="M176,112H152a8,8,0,0,1,0-16h24a8,8,0,0,1,0,16ZM104,96H96V88a8,8,0,0,0-16,0v8H72a8,8,0,0,0,0,16h8v8a8,8,0,0,0,16,0v-8h8a8,8,0,0,0,0-16ZM241.48,200.65a36,36,0,0,1-54.94,4.81c-.12-.12-.24-.24-.35-.37L146.48,160h-37L69.81,205.09l-.35.37A36.08,36.08,0,0,1,44,216,36,36,0,0,1,8.56,173.75a.68.68,0,0,1,0-.14L24.93,89.52A59.88,59.88,0,0,1,83.89,40H172a60.08,60.08,0,0,1,59,49.25c0,.06,0,.12,0,.18l16.37,84.17a.68.68,0,0,1,0,.14A35.74,35.74,0,0,1,241.48,200.65ZM172,144a44,44,0,0,0,0-88H83.89A43.9,43.9,0,0,0,40.68,92.37l0,.13L24.3,176.59A20,20,0,0,0,58,194.3l41.92-47.59a8,8,0,0,1,6-2.71Zm59.7,32.59-8.74-45A60,60,0,0,1,172,160h-4.2L198,194.31a20.09,20.09,0,0,0,17.46,5.39,20,20,0,0,0,16.23-23.11Z"/></symbol>
+<symbol id="i-stack" viewBox="0 0 256 256" fill="currentColor"><path d="M230.91,172A8,8,0,0,1,228,182.91l-96,56a8,8,0,0,1-8.06,0l-96-56A8,8,0,0,1,36,169.09l92,53.65,92-53.65A8,8,0,0,1,230.91,172ZM220,121.09l-92,53.65L36,121.09A8,8,0,0,0,28,134.91l96,56a8,8,0,0,0,8.06,0l96-56A8,8,0,1,0,220,121.09ZM24,80a8,8,0,0,1,4-6.91l96-56a8,8,0,0,1,8.06,0l96,56a8,8,0,0,1,0,13.82l-96,56a8,8,0,0,1-8.06,0l-96-56A8,8,0,0,1,24,80Zm23.88,0L128,126.74,208.12,80,128,33.26Z"/></symbol>
+<symbol id="i-code" viewBox="0 0 256 256" fill="currentColor"><path d="M69.12,94.15,28.5,128l40.62,33.85a8,8,0,1,1-10.24,12.29l-48-40a8,8,0,0,1,0-12.29l48-40a8,8,0,0,1,10.24,12.3Zm176,27.7-48-40a8,8,0,1,0-10.24,12.3L227.5,128l-40.62,33.85a8,8,0,1,0,10.24,12.29l48-40a8,8,0,0,0,0-12.29ZM162.73,32.48a8,8,0,0,0-10.25,4.79l-64,176a8,8,0,0,0,4.79,10.26A8.14,8.14,0,0,0,96,224a8,8,0,0,0,7.52-5.27l64-176A8,8,0,0,0,162.73,32.48Z"/></symbol>
+<symbol id="i-git-branch" viewBox="0 0 256 256" fill="currentColor"><path d="M232,64a32,32,0,1,0-40,31v17a8,8,0,0,1-8,8H96a23.84,23.84,0,0,0-8,1.38V95a32,32,0,1,0-16,0v66a32,32,0,1,0,16,0V144a8,8,0,0,1,8-8h88a24,24,0,0,0,24-24V95A32.06,32.06,0,0,0,232,64ZM64,64A16,16,0,1,1,80,80,16,16,0,0,1,64,64ZM96,192a16,16,0,1,1-16-16A16,16,0,0,1,96,192ZM200,80a16,16,0,1,1,16-16A16,16,0,0,1,200,80Z"/></symbol>
+<symbol id="i-shield-warning" viewBox="0 0 256 256" fill="currentColor"><path d="M120,136V96a8,8,0,0,1,16,0v40a8,8,0,0,1-16,0Zm8,48a12,12,0,1,0-12-12A12,12,0,0,0,128,184ZM224,56v56c0,52.72-25.52,84.67-46.93,102.19-23.06,18.86-46,25.27-47,25.53a8,8,0,0,1-4.2,0c-1-.26-23.91-6.67-47-25.53C57.52,196.67,32,164.72,32,112V56A16,16,0,0,1,48,40H208A16,16,0,0,1,224,56Zm-16,0L48,56l0,56c0,37.3,13.82,67.51,41.07,89.81A128.25,128.25,0,0,0,128,223.62a129.3,129.3,0,0,0,39.41-22.2C194.34,179.16,208,149.07,208,112Z"/></symbol>
+<symbol id="i-network" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><circle cx="64" cy="68" r="28"/><circle cx="196" cy="100" r="28"/><circle cx="112" cy="196" r="28"/><path d="M90 78l80 14M76 94l26 74M181 126l-52 54"/></symbol>
+<symbol id="i-download" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><path d="M128 40v128M84 124l44 44 44-44M40 188v20a8 8 0 0 0 8 8h160a8 8 0 0 0 8-8v-20"/></symbol>
+</svg>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header" data-header>
+    <div class="wrap site-header__bar">
+      <a class="brand" href="index.html#inicio" aria-label="Cristian Castelblanco, ir al inicio">
+        <span class="brand__mark" aria-hidden="true">CC</span>
+        <span class="brand__name">Cristian Castelblanco</span>
+      </a>
+
+      <nav class="nav" id="menu-principal" aria-label="Principal">
+        <ul class="nav__list">
+          <li class="nav__item" data-menu>
+            <button class="nav__trigger" type="button" aria-expanded="false" aria-controls="menu-sobre-mi" data-menu-trigger>
+              Sobre mí <svg class="i" aria-hidden="true"><use href="#i-caret-down"/></svg>
+            </button>
+            <div class="menu" id="menu-sobre-mi" role="group" aria-label="Sobre mí">
+              <a class="menu__link" href="sobre-mi.html#perfil">
+                <strong>Perfil</strong>
+                <span>Desarrollador Full Stack en Bogotá, abierto a empleo y proyectos freelance.</span>
+              </a>
+              <a class="menu__link" href="sobre-mi.html#experiencia">
+                <strong>Experiencia</strong>
+                <span>Prácticas como Analista Junior de QA en Atento Colombia, 6 meses: aplicativo web, APIs, base de datos y pruebas de calidad.</span>
+              </a>
+              <a class="menu__link" href="sobre-mi.html#formacion">
+                <strong>Formación</strong>
+                <span>Técnico profesional titulado e Ingeniería de Software en curso, Fundación Universitaria Compensar.</span>
+              </a>
+              <a class="menu__link" href="sobre-mi.html#como-trabajo">
+                <strong>Cómo trabajo</strong>
+                <span>Alcance claro, Git ordenado, capas de código y calidad desde el inicio.</span>
+              </a>
+            </div>
+          </li>
+
+          <li class="nav__item nav__item--wide" data-menu>
+            <button class="nav__trigger" type="button" aria-expanded="false" aria-controls="menu-stack" data-menu-trigger>
+              Stack <svg class="i" aria-hidden="true"><use href="#i-caret-down"/></svg>
+            </button>
+            <div class="menu menu--wide" id="menu-stack" role="group" aria-label="Stack técnico">
+              <div class="menu__grid">
+                <div class="menu__group"><h3>Frontend</h3><p>HTML, CSS, JavaScript, TypeScript, Bootstrap, Angular</p></div>
+                <div class="menu__group"><h3>Lenguajes</h3><p>C#, JavaScript, TypeScript, Java, Python</p></div>
+                <div class="menu__group"><h3>Backend y servidores</h3><p>ASP.NET Core, Node.js, Apache, Swagger, API REST, Dapper</p></div>
+                <div class="menu__group"><h3>Bases de datos</h3><p>SQL, SQL Server, PostgreSQL, procedimientos almacenados</p></div>
+                <div class="menu__group"><h3>Calidad y pruebas</h3><p>Postman, Selenium, Cypress, SQL injection (básico)</p></div>
+                <div class="menu__group"><h3>Herramientas</h3><p>Git, GitHub, Git LFS, Visual Studio, VS Code, JetBrains, Unity</p></div>
+              </div>
+              <div class="menu__foot">
+                <span>SQL injection en nivel básico</span>
+                <a href="index.html#stack" data-menu-close>Ver el detalle <svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+              </div>
+            </div>
+          </li>
+
+          <li class="nav__item" data-menu>
+            <button class="nav__trigger" type="button" aria-current="page" aria-expanded="false" aria-controls="menu-proyectos" data-menu-trigger>
+              Proyectos <svg class="i" aria-hidden="true"><use href="#i-caret-down"/></svg>
+            </button>
+            <div class="menu" id="menu-proyectos" role="group" aria-label="Proyectos">
+              <a class="menu__link menu__link--icon" href="proyectos.html#bitacora">
+                <img class="menu__thumb" src="assets/img/bitacora-icon.svg" alt="" width="28" height="28" loading="lazy">
+                <strong>Bitácora de Actividades</strong>
+                <span>Full Stack: ASP.NET Core, SQL Server y JavaScript.</span>
+              </a>
+              <a class="menu__link menu__link--icon" href="proyectos.html#nexo">
+                <img class="menu__thumb" src="assets/img/nexo-icon.png" alt="" width="28" height="28" loading="lazy">
+                <strong>NEXO</strong>
+                <span>Emprendimiento: plataforma que conecta talento con quien lo necesita. En construcción.</span>
+              </a>
+              <a class="menu__link menu__link--icon" href="proyectos.html#anime-zombie-battle">
+                <img class="menu__thumb" src="assets/img/anime-zombie-battle-logo.png" alt="" width="28" height="28" loading="lazy">
+                <strong>Anime Zombie Battle</strong>
+                <span>Juego de acción 2D en Unity 6. En pausa.</span>
+              </a>
+              <a class="menu__link menu__link--icon" href="index.html#unity">
+                <svg class="i" aria-hidden="true"><use href="#i-game-controller"/></svg>
+                <strong>Lo que sé de Unity</strong>
+                <span>Menús, escenas, scripts en C# y flujo de trabajo.</span>
+              </a>
+              <div class="menu__foot">
+                <span>3 proyectos en GitHub</span>
+                <a href="proyectos.html">Ver proyectos <svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+              </div>
+            </div>
+          </li>
+
+          <li class="nav__item" data-menu>
+            <button class="nav__trigger" type="button" aria-expanded="false" aria-controls="menu-certificaciones" data-menu-trigger>
+              Certificaciones <svg class="i" aria-hidden="true"><use href="#i-caret-down"/></svg>
+            </button>
+            <div class="menu menu--end" id="menu-certificaciones" role="group" aria-label="Certificaciones">
+              <a class="menu__link" href="assets/certificados/cisco-ccna-introduccion-a-las-redes.pdf" target="_blank" rel="noopener">
+                <strong>CCNA: Introducción a las redes</strong>
+                <span>Cisco Networking Academy, 13 de octubre de 2026</span>
+              </a>
+              <a class="menu__link" href="assets/certificados/oracle-java-programming.pdf" target="_blank" rel="noopener">
+                <strong>Java Programming</strong>
+                <span>Oracle Academy, 5 de mayo de 2026</span>
+              </a>
+              <a class="menu__link" href="assets/certificados/cisco-python-essentials-2.pdf" target="_blank" rel="noopener">
+                <strong>Python Essentials 2</strong>
+                <span>Cisco Networking Academy, 24 de abril de 2026</span>
+              </a>
+              <a class="menu__link" href="assets/certificados/oracle-database-design.pdf" target="_blank" rel="noopener">
+                <strong>Database Design</strong>
+                <span>Oracle Academy, 16 de mayo de 2025</span>
+              </a>
+              <a class="menu__link" href="assets/certificados/oracle-database-foundations.pdf" target="_blank" rel="noopener">
+                <strong>Database Foundations</strong>
+                <span>Oracle Academy, 29 de octubre de 2024</span>
+              </a>
+              <a class="menu__link" href="assets/certificados/oracle-java-fundamentals.pdf" target="_blank" rel="noopener">
+                <strong>Java Fundamentals</strong>
+                <span>Oracle Academy, 15 de septiembre de 2024</span>
+              </a>
+            </div>
+          </li>
+
+          <li class="nav__item" data-menu>
+            <button class="nav__trigger" type="button" aria-expanded="false" aria-controls="menu-contacto" data-menu-trigger>
+              Contacto <svg class="i" aria-hidden="true"><use href="#i-caret-down"/></svg>
+            </button>
+            <div class="menu menu--end" id="menu-contacto" role="group" aria-label="Contacto">
+              <a class="menu__link menu__link--icon" href="mailto:ccamilocastelblancocastro@gmail.com">
+                <svg class="i" aria-hidden="true"><use href="#i-envelope-simple"/></svg>
+                <strong>Correo</strong>
+                <span>ccamilocastelblancocastro@gmail.com</span>
+              </a>
+              <a class="menu__link menu__link--icon" href="https://wa.me/573153351752" target="_blank" rel="noopener">
+                <svg class="i" aria-hidden="true"><use href="#i-whatsapp-logo"/></svg>
+                <strong>WhatsApp</strong>
+                <span>+57 315 335 1752</span>
+              </a>
+              <a class="menu__link menu__link--icon" href="https://github.com/CristianCastro0" target="_blank" rel="noopener">
+                <svg class="i" aria-hidden="true"><use href="#i-github-logo"/></svg>
+                <strong>GitHub</strong>
+                <span>github.com/CristianCastro0</span>
+              </a>
+              <a class="menu__link menu__link--icon" href="https://www.linkedin.com/in/cristian-castelblanco-dev" target="_blank" rel="noopener">
+                <svg class="i" aria-hidden="true"><use href="#i-linkedin-logo"/></svg>
+                <strong>LinkedIn</strong>
+                <span>linkedin.com/in/cristian-castelblanco-dev</span>
+              </a>
+              <a class="menu__link menu__link--icon" href="assets/cv/CV_Cristian_Castelblanco.pdf" download>
+                <svg class="i" aria-hidden="true"><use href="#i-file-pdf"/></svg>
+                <strong>Currículum</strong>
+                <span>Descargar en PDF</span>
+              </a>
+            </div>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Cambiar tema" aria-pressed="false">
+          <svg class="i i-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+          <svg class="i i-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        </button>
+        <button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menú" data-nav-toggle>
+          <svg class="i" aria-hidden="true"><use href="#i-list"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="page-head" aria-labelledby="proyectos-titulo">
+      <div class="wrap">
+        <p class="eyebrow" data-rise>Proyectos</p>
+        <h1 class="page-title" id="proyectos-titulo">Proyectos y <span>casos de estudio</span></h1>
+        <p class="page-lead">Tres proyectos públicos en GitHub: una aplicación full stack, un emprendimiento y un videojuego en Unity. Cada uno cuenta qué problema atiende, cómo está resuelto y en qué estado está.</p>
+        <nav class="jump" aria-label="Ir a un proyecto">
+          <a href="#bitacora"><svg class="i" aria-hidden="true"><use href="#i-database"/></svg>Bitácora de Actividades</a>
+          <a href="#nexo"><svg class="i" aria-hidden="true"><use href="#i-network"/></svg>NEXO</a>
+          <a href="#anime-zombie-battle"><svg class="i" aria-hidden="true"><use href="#i-game-controller"/></svg>Anime Zombie Battle</a>
+        </nav>
+      </div>
+    </section>
+
+    <!-- BITACORA -->
+    <section class="section section--alt" id="bitacora" aria-labelledby="bitacora-titulo">
+      <div class="wrap">
+        <div class="case__head reveal">
+          <p class="kicker">Full Stack</p>
+          <h2 class="case__title" id="bitacora-titulo">Bitácora de Actividades</h2>
+          <p class="case__summary">Aplicación web para registrar tickets, asignar y ampliar horas por categoría (Senior, Desarrollo y Calidad), vincular tareas y administrar usuarios internos.</p>
+        </div>
+        <div class="case__media reveal">
+          <div class="media media--shot media--logo">
+            <img src="assets/img/bitacora-logo.svg" alt="Logo de Bitácora de Actividades: una brújula dorada junto al nombre del proyecto" width="1280" height="720" loading="lazy" decoding="async">
+          </div>
+        </div>
+        <dl class="facts reveal">
+          <div><dt>Tipo</dt><dd>Aplicación web Full Stack</dd></div>
+          <div><dt>Capas del backend</dt><dd>Api, Aplicación, Infraestructura y Dominio</dd></div>
+          <div><dt>Tecnologías</dt><dd>ASP.NET Core (.NET 8), SQL Server y JavaScript</dd></div>
+          <div><dt>Repositorio</dt><dd><a href="https://github.com/CristianCastro0/Bitacora" target="_blank" rel="noopener">CristianCastro0/Bitacora</a></dd></div>
+        </dl>
+        <div class="cols">
+          <article class="card reveal" style="--i:0">
+            <h3>Problema</h3>
+            <p>Centralizar la información operativa para registrar, asignar y ampliar horas por ticket y por categoría (Senior, Desarrollo y Calidad).</p>
+          </article>
+          <article class="card reveal" style="--i:1">
+            <h3>Solución</h3>
+            <p>Aplicación cliente-servidor: frontend en HTML, CSS y JavaScript sin framework y API REST en ASP.NET Core con Swagger, SQL Server, Dapper y procedimientos almacenados. Autenticación por cookie validada contra Active Directory.</p>
+          </article>
+          <article class="card reveal" style="--i:2">
+            <h3>Alcance</h3>
+            <p>7 pantallas, 10 controladores, 28 procedimientos almacenados y 16 tablas documentadas.</p>
+            <p>Vincula tareas a tickets, carga tickets de forma masiva por CSV y exporta el listado de asignaciones a un CSV que abre Excel.</p>
+          </article>
+        </div>
+        <div class="panel reveal">
+          <h3>Mejoras previstas</h3>
+          <p>Pruebas automatizadas, auditoría de cambios, reportes en PDF y roles de acceso más granulares. Hoy el repositorio declara que no tiene pruebas automatizadas.</p>
+        </div>
+        <div class="case__actions">
+          <a class="btn btn--primary" href="https://github.com/CristianCastro0/Bitacora" target="_blank" rel="noopener">Ver código <svg class="i" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+          <a class="link-arrow" href="#nexo">Siguiente proyecto <svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEXO -->
+    <section class="section" id="nexo" aria-labelledby="nexo-titulo">
+      <div class="wrap">
+        <div class="case__head reveal">
+          <p class="kicker">Emprendimiento <span class="status">En construcción</span></p>
+          <h2 class="case__title" id="nexo-titulo">NEXO</h2>
+          <p class="case__tagline">Conectamos talento. Impulsamos futuro.</p>
+          <p class="case__summary">Plataforma digital donde emprendedores y pequeñas empresas publican lo que necesitan (un logo, piezas para redes sociales, una página web, fotos o video) y jóvenes con talento les envían propuestas. El pago queda protegido hasta que el trabajo se entrega, y cada trabajo terminado construye la reputación de quien lo hizo.</p>
+        </div>
+        <div class="case__media reveal">
+          <div class="media media--shot media--logo">
+              <img src="assets/img/nexo-logo.png" alt="Logo de NEXO: Conectamos talento. Impulsamos futuro." width="1060" height="596" loading="lazy" decoding="async">
+            </div>
+        </div>
+        <dl class="facts reveal">
+          <div><dt>Tipo</dt><dd>Emprendimiento: plataforma digital</dd></div>
+          <div><dt>Estado</dt><dd>En construcción: prototipo navegable con datos de ejemplo. Ya se presentó en la Semana de la Innovación y se sigue construyendo.</dd></div>
+          <div><dt>Equipo</dt><dd>2 integrantes: Cristian Castelblanco y Juan Jose Bravo Avila</dd></div>
+          <div><dt>Tecnología</dt><dd>Por definir</dd></div>
+          <div><dt>Repositorio</dt><dd><a href="https://github.com/CristianCastro0/Nexo" target="_blank" rel="noopener">CristianCastro0/Nexo</a></dd></div>
+        </dl>
+        <div class="cols">
+          <article class="card reveal" style="--i:0">
+            <h3>El problema</h3>
+            <p>Quien necesita un servicio digital no sabe a quién contratar, no puede comparar precios y teme pagar por adelantado a un desconocido. Los jóvenes con talento no tienen cómo conseguir clientes ni demostrar su experiencia.</p>
+            <p>Hoy esto se resuelve por recomendación, redes sociales y grupos de mensajería: sin comparación de propuestas, sin protección del pago y sin historial.</p>
+          </article>
+          <article class="card reveal" style="--i:1">
+            <h3>Cómo funcionará</h3>
+            <ol class="steps">
+              <li>El cliente publica el trabajo: qué necesita, presupuesto y fecha límite.</li>
+              <li>Los talentos envían propuestas con precio, plazo y mensaje.</li>
+              <li>El cliente compara perfiles (calificación, trabajos realizados, cumplimiento) y elige.</li>
+              <li>El cliente paga a través de NEXO y el dinero queda retenido.</li>
+              <li>El talento entrega y el cliente aprueba; entonces se libera el pago.</li>
+              <li>Ambos lados quedan con reputación: calificación e historial.</li>
+            </ol>
+          </article>
+          <article class="card reveal" style="--i:2">
+            <h3>Qué incluirá</h3>
+            <p>Primera versión (MVP):</p>
+            <ul class="bullets">
+              <li>Registro y perfiles</li>
+              <li>Publicación de trabajos, búsqueda y filtros</li>
+              <li>Propuestas y chat</li>
+              <li>Calificaciones e historial</li>
+              <li>Pago con retención y verificación de identidad</li>
+            </ul>
+            <p style="margin-top:1rem">Más adelante: servicios del hogar, NEXO Express para trabajos urgentes, suscripciones y servicios destacados, y geolocalización.</p>
+          </article>
+        </div>
+        <div class="panel reveal">
+          <h3>Estado</h3>
+          <ul class="stages">
+            <li><span>Idea y documento base</span><span class="badge badge--ok">Hecho</span></li>
+            <li><span>Prototipo navegable con datos de ejemplo</span><span class="badge badge--ok">Hecho</span></li>
+            <li><span>Presentación en la Semana de la Innovación</span><span class="badge badge--ok">Hecho</span></li>
+            <li><span>Validación con emprendedores y jóvenes</span><span class="badge badge--now">En curso</span></li>
+            <li><span>Primera versión funcional (MVP)</span><span class="badge">Por empezar</span></li>
+          </ul>
+          <p>Hoy el repositorio contiene solo el README; el código y los documentos se irán incorporando.</p>
+        </div>
+        <div class="case__actions">
+          <a class="btn btn--primary" href="https://github.com/CristianCastro0/Nexo" target="_blank" rel="noopener">Ver repositorio <svg class="i" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+          <a class="link-arrow" href="#anime-zombie-battle">Siguiente proyecto <svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ANIME ZOMBIE BATTLE -->
+    <section class="section section--alt" id="anime-zombie-battle" aria-labelledby="azb-titulo">
+      <div class="wrap">
+        <div class="case__head reveal">
+          <p class="kicker">Videojuego <span class="status status--pause">En pausa</span></p>
+          <h2 class="case__title" id="azb-titulo">Anime Zombie Battle</h2>
+          <p class="case__summary">Juego de acción 2D para PC en el que se resisten oleadas interminables de zombis y se enfrentan jefes en una arena. Es un proyecto independiente, individual y a tiempo parcial, hecho con Unity y pensado para publicarse en Steam. El desarrollo está en pausa.</p>
+        </div>
+        <div class="case__media reveal">
+          <div class="media media--banner">
+            <div class="ph" role="img" aria-label="Espacio reservado para el banner del juego">
+              <span class="ph__label">Banner del juego 1200 x 500</span>
+            </div>
+            <img src="assets/img/anime-zombie-battle-banner.png" alt="Banner de Anime Zombie Battle" width="1200" height="500" loading="lazy" decoding="async" onerror="this.remove()">
+          </div>
+        </div>
+        <dl class="facts reveal">
+          <div><dt>Tipo</dt><dd>Juego de acción 2D (beat 'em up)</dd></div>
+          <div><dt>Estado</dt><dd>En pausa, en desarrollo temprano</dd></div>
+          <div><dt>Motor y lenguaje</dt><dd>Unity 6 (6000.3) y C#</dd></div>
+          <div><dt>Plataforma</dt><dd>PC con Windows, para Steam (previsto)</dd></div>
+          <div><dt>Repositorio</dt><dd><a href="https://github.com/CristianCastro0/Anime-Zombie-Battle" target="_blank" rel="noopener">CristianCastro0/Anime-Zombie-Battle</a></dd></div>
+        </dl>
+        <div class="cols">
+          <article class="card reveal" style="--i:0">
+            <h3>Qué es</h3>
+            <p>La propuesta: un jugador, una arena y oleadas sin fin, con un jefe intermedio que avisa antes de golpear. Cuanto más se aguanta, más puntos, y el mejor puntaje se guarda.</p>
+            <p>Es mi primer proyecto con un motor de videojuegos: vengo del mundo de C# y .NET.</p>
+          </article>
+          <article class="card reveal" style="--i:1">
+            <h3>Qué tiene hoy</h3>
+            <p>Base del proyecto en Unity 6 con Git, Git LFS y el nuevo Input System; identidad visual (logo y banner); arte de interfaz con botones en cuatro estados e íconos; y un menú principal donde Jugar carga la arena y Salir cierra el juego.</p>
+          </article>
+          <article class="card reveal" style="--i:2">
+            <h3>Qué quedó pendiente</h3>
+            <p>Según la hoja de ruta del repositorio: un prototipo jugable (jugador, ataque, primer zombi, cámara y vida con figuras simples). Después, oleadas con object pooling, jefe intermedio, puntaje con mejor marca guardada, pausa, audio y publicación en Steam.</p>
+          </article>
+        </div>
+        <div class="panel reveal">
+          <h3>Lo que sé de Unity</h3>
+          <p>Menús con uGUI y TextMesh Pro, cambio de escenas, scripts en C# y flujo de trabajo con Git. El detalle está en la página de inicio.</p>
+          <a class="link-arrow" href="index.html#unity">Ver en la página de inicio <svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+        </div>
+        <div class="case__actions">
+          <a class="btn btn--primary" href="https://github.com/CristianCastro0/Anime-Zombie-Battle" target="_blank" rel="noopener">Ver código <svg class="i" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+          <a class="link-arrow" href="index.html#contacto">Contáctame <svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CIERRE -->
+    <section class="section" aria-labelledby="cierre-titulo">
+      <div class="wrap closing reveal">
+        <h2 class="section__title" id="cierre-titulo">¿Tienes una vacante o un proyecto?</h2>
+        <p class="section__lead">Escríbeme por el canal que prefieras. Estoy en Bogotá, Colombia.</p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="index.html#contacto">Contáctame <svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+          <a class="btn btn--ghost" href="https://github.com/CristianCastro0" target="_blank" rel="noopener">GitHub <svg class="i" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+          <a class="btn btn--ghost" href="https://www.linkedin.com/in/cristian-castelblanco-dev" target="_blank" rel="noopener">LinkedIn <svg class="i" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap site-footer__bar">
+      <p>© 2026 Cristian Castelblanco. Bogotá, Colombia.</p>
+      <nav class="site-footer__links" aria-label="Pie de página">
+        <a href="index.html">Inicio</a>
+        <a href="sobre-mi.html">Sobre mí</a>
+        <a href="proyectos.html">Proyectos</a>
+        <a href="https://github.com/CristianCastro0" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/cristian-castelblanco-dev" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://wa.me/573153351752" target="_blank" rel="noopener">WhatsApp</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="assets/js/landing.js" defer></script>
+</body>
+</html>
