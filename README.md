@@ -18,7 +18,7 @@ Sitio estático en HTML, CSS y JavaScript sin dependencias ni paso de compilaci�
 ## Proyectos del portafolio
 
 - [Bitácora de Actividades](https://github.com/CristianCastro0/Bitacora): aplicación web full stack con ASP.NET Core, SQL Server y JavaScript.
-- [NEXO](https://github.com/CristianCastro0/Nexo): emprendimiento en construcción.
+- [NEXO](https://github.com/CristianCastro0/Nexo): proyecto personal en desarrollo.
 - [Anime Zombie Battle](https://github.com/CristianCastro0/Anime-Zombie-Battle): videojuego 2D en Unity 6 (en pausa).
 
 ## Créditos
